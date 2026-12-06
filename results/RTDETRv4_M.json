@@ -1,0 +1,11 @@
+{
+ "model": "RTDETRv4_M",
+ "mAP50": 0.9617,
+ "pass": true,
+ "threshold": 0.6,
+ "config": "configs/rtv4/rtv4_hgnetv2_m_coco.yml",
+ "init": "rtv4_hgnetv2_m_coco.pth",
+ "epochs": 30,
+ "seed": 0,
+ "commit": "55fefaaed7efe2a5f72d0a18fd4e05965e35c292"
+}
