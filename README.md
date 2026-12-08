@@ -50,6 +50,7 @@ All runs (sizes, seeds, 60-epoch runs):
 | `RTDETRv4` | default | `rtv4_hgnetv2_s_coco.pth` | 30 | 0 | 0.961 |
 | `RTDETRv4__s1` | default | `rtv4_hgnetv2_s_coco.pth` | 30 | 1 | 0.960 |
 | `RTDETRv4__s2` | default | `rtv4_hgnetv2_s_coco.pth` | 30 | 2 | 0.959 |
+| `RTDETRv4__ep60` | default | `rtv4_hgnetv2_s_coco.pth` | 60 | 0 | 0.965 |
 | `RTDETRv4_L` | L | `rtv4_hgnetv2_l_coco.pth` | 30 | 0 | 0.966 |
 | `RTDETRv4_M` | M | `rtv4_hgnetv2_m_coco.pth` | 30 | 0 | 0.962 |
 | `RTDETRv4_X` | X | `rtv4_hgnetv2_x_coco.pth` | 30 | 0 | 0.967 |
